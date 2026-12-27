@@ -27,6 +27,12 @@ rate, while this table's DER counts marks and the corpus here is classical Arabi
 metric both report, this model is about ten times worse. A 40,000-row training budget, a
 five-character context and a CPU budget of two minutes are the reason, not a different definition.
 
+![A capture of make eval, make case-endings and make test running](docs/demo.gif)
+
+*The GIF is a capture of the real commands above, not a mock: `make eval`,
+`make case-endings`, `make test`. The Arabic output of the CLI is not shown
+because terminal fonts do not shape Arabic joining correctly.*
+
 Sources for the published row: [Advancing Arabic Diacritization: Improved Datasets, Benchmarking,
 and State-of-the-Art Models](https://aclanthology.org/2025.emnlp-main.846.pdf), EMNLP 2025.
 
