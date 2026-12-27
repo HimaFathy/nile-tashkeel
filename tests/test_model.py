@@ -58,3 +58,30 @@ def test_prepare_returns_word_list():
     letters, pos_info, words = prepare(list("كتب الولد"))
     assert words == ["كتب", "الولد"]
     assert pos_info[0][1] == 0 and pos_info[4][1] == 0
+
+
+def test_keys_survive_a_save_and_load(tmp_path):
+    """Regression guard: a "|"-joined key turned the int position into a string.
+
+    That bug silently disabled the word-identity level for every model loaded
+    from disk, which is how all published numbers were measured before it was
+    found.
+    """
+    examples = [align("كتب الولد الدرس") for _ in range(4)]
+    model = BackoffTagger().fit(examples, prune_every=0)
+    path = tmp_path / "m.json.gz"
+    model.save(str(path))
+    loaded = BackoffTagger.load(str(path))
+    letters = align("كتب الولد الدرس")[0]
+    assert loaded.predict(letters) == model.predict(letters)
+    _, sources = loaded.predict_with_source(letters)
+    assert "w" in sources, "word-identity level stopped answering after a round trip"
+
+
+def test_cross_word_levels_sit_below_the_local_windows():
+    from nile_tashkeel.features import context_keys, prepare
+
+    folded, pos_info, words = prepare(list("الكتاب"))
+    order = [key[0] for key in context_keys(folded, 2, pos_info, words, cross_word=True)]
+    assert order.index("ctx5") < order.index("wprev")
+    assert order.index("ctx3") < order.index("wprev")

@@ -3,32 +3,46 @@
   "letter_positions": 118633,
   "levels": [
     {
+      "level": "w",
+      "positions": 85045,
+      "share_pct": 71.69,
+      "exact_match_pct": 92.05,
+      "mark_share_pct": 57.1
+    },
+    {
       "level": "ctx5",
-      "positions": 103608,
-      "share_pct": 87.33,
-      "exact_match_pct": 89.22,
-      "mark_share_pct": 68.01
+      "positions": 22986,
+      "share_pct": 19.38,
+      "exact_match_pct": 87.58,
+      "mark_share_pct": 14.02
     },
     {
       "level": "ctx3",
-      "positions": 14582,
-      "share_pct": 12.29,
-      "exact_match_pct": 63.89,
-      "mark_share_pct": 10.45
+      "positions": 10103,
+      "share_pct": 8.52,
+      "exact_match_pct": 62.98,
+      "mark_share_pct": 7.28
     },
     {
       "level": "ctx2",
-      "positions": 419,
-      "share_pct": 0.35,
-      "exact_match_pct": 49.88,
-      "mark_share_pct": 0.3
+      "positions": 477,
+      "share_pct": 0.4,
+      "exact_match_pct": 46.54,
+      "mark_share_pct": 0.36
     },
     {
       "level": "ctx1",
-      "positions": 24,
+      "positions": 21,
       "share_pct": 0.02,
-      "exact_match_pct": 45.83,
+      "exact_match_pct": 52.38,
       "mark_share_pct": 0.02
+    },
+    {
+      "level": "letter",
+      "positions": 1,
+      "share_pct": 0.0,
+      "exact_match_pct": 0.0,
+      "mark_share_pct": 0.0
     }
   ]
 }

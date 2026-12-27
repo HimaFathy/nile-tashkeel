@@ -20,14 +20,15 @@ MIN_COUNT = 3
 
 
 class BackoffTagger:
-    def __init__(self, min_count: int = MIN_COUNT):
+    def __init__(self, min_count: int = MIN_COUNT, cross_word: bool = False):
         self.min_count = min_count
+        self.cross_word = cross_word
         # level -> key -> {label: count}
         self.tables: list[dict] = []
         self.default = ""
 
     # ---------------------------------------------------------------- training
-    def fit(self, examples, prune_every: int = 2000) -> "BackoffTagger":
+    def fit(self, examples, prune_every: int = 500) -> "BackoffTagger":
         """examples: iterable of (letters, labels).
 
         Counting is streamed and singletons are pruned as training goes, so the
@@ -41,8 +42,8 @@ class BackoffTagger:
             folded, pos_info, words = prepare(letters)
             for i, label in enumerate(labels):
                 totals[label] += 1
-                for level, key in enumerate(context_keys(folded, i, pos_info, words)):
-                    table = tables[level]
+                for key in context_keys(folded, i, pos_info, words, self.cross_word):
+                    table = tables[_level_of(key)]
                     if key not in table:
                         table[key] = defaultdict(int)
                     table[key][label] += 1
@@ -54,7 +55,7 @@ class BackoffTagger:
 
     # -------------------------------------------------------------- prediction
     def label_at(self, folded, i, pos_info, words) -> str:
-        for key in context_keys(folded, i, pos_info, words):
+        for key in context_keys(folded, i, pos_info, words, self.cross_word):
             bucket = self.tables[_level_of(key)]
             counts = bucket.get(key)
             if counts is None:
@@ -83,7 +84,7 @@ class BackoffTagger:
         return labels, sources
 
     def label_at_with_source(self, folded, i, pos_info, words):
-        for key in context_keys(folded, i, pos_info, words):
+        for key in context_keys(folded, i, pos_info, words, self.cross_word):
             level = _level_of(key)
             counts = self.tables[level].get(key)
             if counts is None:
@@ -97,9 +98,15 @@ class BackoffTagger:
     def save(self, path: str) -> None:
         payload = {
             "min_count": self.min_count,
+            "cross_word": self.cross_word,
+            "level_names": LEVEL_NAMES,
             "default": self.default,
+            # Keys are written as lists, not as "|"-joined strings: a joined key
+            # turns the integer position into a string on load, and every key
+            # that carries a position then silently stops matching. That bug cost
+            # the word-identity and cross-word levels entirely.
             "tables": [
-                [["|".join(map(str, key)), counts] for key, counts in table.items()]
+                [[list(key), counts] for key, counts in table.items()]
                 for table in self.tables
             ],
         }
@@ -110,16 +117,24 @@ class BackoffTagger:
     def load(cls, path: str) -> "BackoffTagger":
         with gzip.open(path, "rt", encoding="utf-8") as fh:
             payload = json.load(fh)
-        model = cls(payload["min_count"])
+        model = cls(payload["min_count"], payload.get("cross_word", False))
         model.default = payload["default"]
-        model.tables = [
-            {tuple(key.split("|")): counts for key, counts in table}
-            for table in payload["tables"]
-        ]
+        # A model saved before the cross-word levels existed lists its tables in
+        # the old order; map them by level name so old models keep loading.
+        saved_names = payload.get("level_names", LEGACY_LEVEL_NAMES)
+        tables: list[dict] = [{} for _ in LEVEL_NAMES]
+        for name, table in zip(saved_names, payload["tables"]):
+            tables[LEVEL_NAMES.index(name)] = {
+                tuple(key) if isinstance(key, list) else tuple(key.split("|")): counts
+                for key, counts in table
+            }
+        model.tables = tables
         return model
 
 
-LEVEL_NAMES = ["w", "ctx5", "ctx3", "ctx2", "ctx1", "prefix", "suffix", "letter", "punct"]
+LEVEL_NAMES = ["w", "wprev", "wnext", "ctx5", "ctx3", "ctx2", "ctx1", "prefix", "suffix",
+               "letter", "punct"]
+LEGACY_LEVEL_NAMES = ["w", "ctx5", "ctx3", "ctx2", "ctx1", "prefix", "suffix", "letter", "punct"]
 
 
 def _level_of(key: tuple) -> int:

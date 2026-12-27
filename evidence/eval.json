@@ -45,33 +45,33 @@
   },
   "backoff": {
     "all_marks": {
-      "der_pct": 17.78,
+      "der_pct": 14.51,
       "gold_marks": 187079,
-      "errors": 33268,
-      "substitutions": 28653,
-      "deletions": 2382,
-      "insertions": 2233
+      "errors": 27144,
+      "substitutions": 23391,
+      "deletions": 1940,
+      "insertions": 1813
     },
     "no_case_endings": {
-      "der_pct": 11.75,
+      "der_pct": 9.37,
       "gold_marks": 142667,
-      "errors": 16770,
-      "substitutions": 13639,
-      "deletions": 1260,
-      "insertions": 1871
+      "errors": 13373,
+      "substitutions": 11010,
+      "deletions": 988,
+      "insertions": 1375
     },
-    "model_bytes": 1744432,
+    "model_bytes": 1189621,
     "context_counts": {
-      "w": 84381,
-      "ctx5": 72255,
-      "ctx3": 10044,
-      "ctx2": 2516,
-      "ctx1": 5349,
-      "prefix": 17199,
-      "suffix": 11471,
-      "letter": 154,
-      "punct": 32
+      "w": 44227,
+      "ctx5": 0,
+      "ctx3": 0,
+      "ctx2": 52181,
+      "ctx1": 8394,
+      "prefix": 1440,
+      "suffix": 1434,
+      "letter": 10474,
+      "punct": 10326
     }
   },
-  "seconds": 2.8
+  "seconds": 2.5
 }

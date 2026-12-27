@@ -1,19 +1,22 @@
 {
   "train_rows": 40000,
   "train_chars": 11821823,
-  "seconds": 83.3,
-  "peak_rss_mb": 1844,
+  "seconds": 115.2,
+  "peak_rss_mb": 1794,
   "context_counts": {
-    "w": 84381,
-    "ctx5": 72255,
-    "ctx3": 10044,
-    "ctx2": 2516,
-    "ctx1": 5349,
-    "prefix": 17199,
-    "suffix": 11471,
-    "letter": 154,
-    "punct": 32
+    "w": 44227,
+    "wprev": 0,
+    "wnext": 0,
+    "ctx5": 52181,
+    "ctx3": 8394,
+    "ctx2": 1440,
+    "ctx1": 1434,
+    "prefix": 10474,
+    "suffix": 10326,
+    "letter": 123,
+    "punct": 38
   },
-  "model_bytes": 1744432,
+  "cross_word": false,
+  "model_bytes": 1189622,
   "default_label": ""
 }

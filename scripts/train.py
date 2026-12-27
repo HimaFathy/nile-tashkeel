@@ -15,7 +15,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 
 from nile_tashkeel.corpus import align, load_rows  # noqa: E402
-from nile_tashkeel.model import BackoffTagger  # noqa: E402
+from nile_tashkeel.model import LEVEL_NAMES, BackoffTagger  # noqa: E402
 
 
 def stream_pairs(path: str, limit: int | None):
@@ -33,12 +33,19 @@ def main() -> None:
     ap.add_argument("--train", required=True, help="parquet shard with a diacratized column")
     ap.add_argument("--out", default="models/backoff.json.gz")
     ap.add_argument("--rows", type=int, default=40000)
+    ap.add_argument("--min-count", type=int, default=None,
+                    help="contexts need this much support before they answer (default 3)")
+    ap.add_argument("--cross-word", action="store_true",
+                    help="add previous/next word context levels (bigram features)")
     args = ap.parse_args()
 
     t0 = time.time()
     examples = list(stream_pairs(args.train, args.rows))
     chars = sum(len(letters) for letters, _ in examples)
-    model = BackoffTagger().fit(examples)
+    model = BackoffTagger(cross_word=args.cross_word)
+    if args.min_count:
+        model.min_count = args.min_count
+    model.fit(examples)
     secs = round(time.time() - t0, 1)
     Path(args.out).parent.mkdir(parents=True, exist_ok=True)
     model.save(args.out)
@@ -47,9 +54,8 @@ def main() -> None:
         "train_chars": chars,
         "seconds": secs,
         "peak_rss_mb": resource.getrusage(resource.RUSAGE_SELF).ru_maxrss // 1024,
-        "context_counts": dict(zip(
-            ["w", "ctx5", "ctx3", "ctx2", "ctx1", "prefix", "suffix", "letter", "punct"],
-            [len(t) for t in model.tables])),
+        "context_counts": dict(zip(LEVEL_NAMES, [len(t) for t in model.tables])),
+        "cross_word": model.cross_word,
         "model_bytes": Path(args.out).stat().st_size,
         "default_label": model.default,
     }

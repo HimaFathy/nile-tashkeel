@@ -1,55 +1,65 @@
 {
   "sample_rows": 500,
-  "full_der_pct": 17.82,
+  "full_der_pct": 14.58,
   "variants": [
     {
       "variant": "full model",
-      "der_pct": 17.82,
+      "der_pct": 14.58,
       "delta_pp": 0.0
     },
     {
       "variant": "without w",
-      "der_pct": 17.82,
+      "der_pct": 17.28,
+      "delta_pp": 2.7
+    },
+    {
+      "variant": "without wprev",
+      "der_pct": 14.58,
+      "delta_pp": 0.0
+    },
+    {
+      "variant": "without wnext",
+      "der_pct": 14.58,
       "delta_pp": 0.0
     },
     {
       "variant": "without ctx5",
-      "der_pct": 27.67,
-      "delta_pp": 9.85
+      "der_pct": 17.18,
+      "delta_pp": 2.6
     },
     {
       "variant": "without ctx3",
-      "der_pct": 18.76,
-      "delta_pp": 0.94
+      "der_pct": 15.18,
+      "delta_pp": 0.6
     },
     {
       "variant": "without ctx2",
-      "der_pct": 17.85,
-      "delta_pp": 0.03
+      "der_pct": 14.62,
+      "delta_pp": 0.04
     },
     {
       "variant": "without ctx1",
-      "der_pct": 17.82,
-      "delta_pp": 0.0
+      "der_pct": 14.57,
+      "delta_pp": -0.01
     },
     {
       "variant": "without prefix",
-      "der_pct": 17.82,
+      "der_pct": 14.58,
       "delta_pp": 0.0
     },
     {
       "variant": "without suffix",
-      "der_pct": 17.82,
+      "der_pct": 14.58,
       "delta_pp": 0.0
     },
     {
       "variant": "without letter",
-      "der_pct": 17.82,
+      "der_pct": 14.58,
       "delta_pp": 0.0
     },
     {
       "variant": "without punct",
-      "der_pct": 17.82,
+      "der_pct": 14.58,
       "delta_pp": 0.0
     }
   ]

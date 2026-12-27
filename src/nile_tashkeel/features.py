@@ -33,7 +33,8 @@ def position_class(pos: int, length: int) -> str:
     return "mid"
 
 
-def context_keys(letters: list[str], i: int, pos_info, words: list[str]) -> list[tuple]:
+def context_keys(letters: list[str], i: int, pos_info, words: list[str],
+                 cross_word: bool = False) -> list[tuple]:
     """Feature keys from most specific to most general.
 
     Word-identity keys are kept only for short words. A full-form key for every
@@ -56,6 +57,20 @@ def context_keys(letters: list[str], i: int, pos_info, words: list[str]) -> list
     keys.extend([
         ("ctx5", prev2, prev1, ch, next1, next2, pclass),
         ("ctx3", prev1, ch, next1, pclass),
+    ])
+    if cross_word:
+        # A neighbouring word is weaker evidence than the letters immediately
+        # around the mark, so these levels sit *below* the local windows: they
+        # answer only where the local context was never seen. Putting them first
+        # measured 26.26% DER against 14.51% - a confident weak feature beating
+        # a strong one is how a backoff model gets worse.
+        prev_word = words[w - 1] if w > 0 else BOUNDARY
+        next_word = words[w + 1] if w + 1 < len(words) else BOUNDARY
+        keys.extend([
+            ("wprev", prev_word, pos, pclass),
+            ("wnext", next_word, pos, pclass),
+        ])
+    keys.extend([
         ("ctx2", ch, next1, pclass),
         ("ctx1", prev1, ch, pclass),
         ("prefix", ch, word[:2], pclass),

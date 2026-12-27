@@ -1,7 +1,7 @@
 PYTHONPATH := src
 export PYTHONPATH
 
-.PHONY: setup data train eval ablation attribution errors test all
+.PHONY: setup data train eval ablation attribution errors case-endings test all
 
 setup:
 	pip install -e '.[test]'
@@ -25,7 +25,10 @@ attribution:
 errors:
 	python scripts/error_analysis.py --test data/test-00000-of-00001-56edf7a2e1f6defc.parquet --rows 1000
 
+case-endings:
+	python scripts/case_endings.py --test data/test-00000-of-00001-56edf7a2e1f6defc.parquet --rows 1000
+
 test:
 	pytest tests/ -q
 
-all: test eval ablation attribution errors
+all: test eval ablation attribution errors case-endings

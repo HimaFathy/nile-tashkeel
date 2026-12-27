@@ -1,0 +1,61 @@
+{
+  "test_rows": 1000,
+  "systems": [
+    {
+      "model": "backoff.json.gz",
+      "cross_word": false,
+      "rules": false,
+      "der_all_marks_pct": 14.51,
+      "der_no_case_endings_pct": 9.37,
+      "errors": 27144,
+      "gold_marks": 187079,
+      "rules_fired": {},
+      "marks_changed_by_rules": 0,
+      "seconds": 1.2
+    },
+    {
+      "model": "backoff.json.gz",
+      "cross_word": false,
+      "rules": true,
+      "der_all_marks_pct": 15.25,
+      "der_no_case_endings_pct": 9.37,
+      "errors": 28536,
+      "gold_marks": 187079,
+      "rules_fired": {
+        "preposition_governs_genitive": 2546,
+        "definite_drops_tanwin": 83,
+        "construct_drops_tanwin": 294
+      },
+      "marks_changed_by_rules": 2923,
+      "seconds": 2.4
+    },
+    {
+      "model": "backoff-cross.json.gz",
+      "cross_word": true,
+      "rules": false,
+      "der_all_marks_pct": 14.55,
+      "der_no_case_endings_pct": 9.42,
+      "errors": 27211,
+      "gold_marks": 187079,
+      "rules_fired": {},
+      "marks_changed_by_rules": 0,
+      "seconds": 1.6
+    },
+    {
+      "model": "backoff-cross.json.gz",
+      "cross_word": true,
+      "rules": true,
+      "der_all_marks_pct": 15.29,
+      "der_no_case_endings_pct": 9.42,
+      "errors": 28602,
+      "gold_marks": 187079,
+      "rules_fired": {
+        "preposition_governs_genitive": 2541,
+        "definite_drops_tanwin": 84,
+        "construct_drops_tanwin": 295
+      },
+      "marks_changed_by_rules": 2920,
+      "seconds": 2.8
+    }
+  ]
+}
