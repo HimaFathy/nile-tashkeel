@@ -1,0 +1,77 @@
+{
+  "sample": {
+    "rows": 1000,
+    "chars": 295674,
+    "first_row": 0,
+    "source": "test-00000-of-00001-56edf7a2e1f6defc.parquet"
+  },
+  "identity": {
+    "all_marks": {
+      "der_pct": 100.0,
+      "gold_marks": 187079,
+      "errors": 187079,
+      "substitutions": 0,
+      "deletions": 187079,
+      "insertions": 0
+    },
+    "no_case_endings": {
+      "der_pct": 100.0,
+      "gold_marks": 142667,
+      "errors": 142667,
+      "substitutions": 0,
+      "deletions": 142667,
+      "insertions": 0
+    },
+    "note": "emits no marks; 100% DER is the definition, kept as the floor"
+  },
+  "unigram": {
+    "all_marks": {
+      "der_pct": 56.51,
+      "gold_marks": 187079,
+      "errors": 105726,
+      "substitutions": 86793,
+      "deletions": 10730,
+      "insertions": 8203
+    },
+    "no_case_endings": {
+      "der_pct": 53.05,
+      "gold_marks": 142667,
+      "errors": 75690,
+      "substitutions": 59274,
+      "deletions": 9266,
+      "insertions": 7150
+    },
+    "trained_on_rows": 5000
+  },
+  "backoff": {
+    "all_marks": {
+      "der_pct": 17.78,
+      "gold_marks": 187079,
+      "errors": 33268,
+      "substitutions": 28653,
+      "deletions": 2382,
+      "insertions": 2233
+    },
+    "no_case_endings": {
+      "der_pct": 11.75,
+      "gold_marks": 142667,
+      "errors": 16770,
+      "substitutions": 13639,
+      "deletions": 1260,
+      "insertions": 1871
+    },
+    "model_bytes": 1744432,
+    "context_counts": {
+      "w": 84381,
+      "ctx5": 72255,
+      "ctx3": 10044,
+      "ctx2": 2516,
+      "ctx1": 5349,
+      "prefix": 17199,
+      "suffix": 11471,
+      "letter": 154,
+      "punct": 32
+    }
+  },
+  "seconds": 2.8
+}

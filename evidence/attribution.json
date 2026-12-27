@@ -1,0 +1,34 @@
+{
+  "sample_rows": 500,
+  "letter_positions": 118633,
+  "levels": [
+    {
+      "level": "ctx5",
+      "positions": 103608,
+      "share_pct": 87.33,
+      "exact_match_pct": 89.22,
+      "mark_share_pct": 68.01
+    },
+    {
+      "level": "ctx3",
+      "positions": 14582,
+      "share_pct": 12.29,
+      "exact_match_pct": 63.89,
+      "mark_share_pct": 10.45
+    },
+    {
+      "level": "ctx2",
+      "positions": 419,
+      "share_pct": 0.35,
+      "exact_match_pct": 49.88,
+      "mark_share_pct": 0.3
+    },
+    {
+      "level": "ctx1",
+      "positions": 24,
+      "share_pct": 0.02,
+      "exact_match_pct": 45.83,
+      "mark_share_pct": 0.02
+    }
+  ]
+}

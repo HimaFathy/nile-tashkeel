@@ -1,0 +1,19 @@
+{
+  "train_rows": 40000,
+  "train_chars": 11821823,
+  "seconds": 83.3,
+  "peak_rss_mb": 1844,
+  "context_counts": {
+    "w": 84381,
+    "ctx5": 72255,
+    "ctx3": 10044,
+    "ctx2": 2516,
+    "ctx1": 5349,
+    "prefix": 17199,
+    "suffix": 11471,
+    "letter": 154,
+    "punct": 32
+  },
+  "model_bytes": 1744432,
+  "default_label": ""
+}

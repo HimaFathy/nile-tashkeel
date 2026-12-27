@@ -1,0 +1,1115 @@
+{
+  "sample_rows": 1000,
+  "words": 58945,
+  "words_with_an_error": 22972,
+  "word_error_rate_pct": 38.97,
+  "mark_causes": {
+    "correct": 203997,
+    "case_ending:wrong_vowel": 13924,
+    "wrong_vowel": 10169,
+    "inserted_mark": 1871,
+    "vowel_replaced_by_other_mark": 1817,
+    "other": 1513,
+    "missing_mark": 1260,
+    "case_ending:missing_mark": 1122,
+    "case_ending:other": 554,
+    "case_ending:vowel_replaced_by_other_mark": 499,
+    "case_ending:inserted_mark": 362,
+    "missing_shadda": 139,
+    "case_ending:missing_shadda": 32,
+    "case_ending:added_shadda": 5,
+    "added_shadda": 1
+  },
+  "top_wrong_words": [
+    {
+      "word": "ان",
+      "errors": 293
+    },
+    {
+      "word": "من",
+      "errors": 174
+    },
+    {
+      "word": "الله",
+      "errors": 156
+    },
+    {
+      "word": "بن",
+      "errors": 156
+    },
+    {
+      "word": "ابن",
+      "errors": 91
+    },
+    {
+      "word": "قوله",
+      "errors": 71
+    },
+    {
+      "word": "غير",
+      "errors": 69
+    },
+    {
+      "word": "يكون",
+      "errors": 62
+    },
+    {
+      "word": "كل",
+      "errors": 56
+    },
+    {
+      "word": "رسول",
+      "errors": 54
+    },
+    {
+      "word": "ذكر",
+      "errors": 46
+    },
+    {
+      "word": "قول",
+      "errors": 46
+    },
+    {
+      "word": "علي",
+      "errors": 46
+    },
+    {
+      "word": "اخر",
+      "errors": 45
+    },
+    {
+      "word": "المشتري",
+      "errors": 44
+    },
+    {
+      "word": "فان",
+      "errors": 40
+    },
+    {
+      "word": "الي",
+      "errors": 39
+    },
+    {
+      "word": "الا",
+      "errors": 38
+    },
+    {
+      "word": "وان",
+      "errors": 38
+    },
+    {
+      "word": "الاول",
+      "errors": 37
+    },
+    {
+      "word": "الرجل",
+      "errors": 36
+    },
+    {
+      "word": "عبد",
+      "errors": 35
+    },
+    {
+      "word": "عن",
+      "errors": 34
+    },
+    {
+      "word": "الدين",
+      "errors": 32
+    },
+    {
+      "word": "وجه",
+      "errors": 32
+    },
+    {
+      "word": "محمد",
+      "errors": 31
+    },
+    {
+      "word": "وسلم",
+      "errors": 30
+    },
+    {
+      "word": "بقوله",
+      "errors": 30
+    },
+    {
+      "word": "ام",
+      "errors": 30
+    },
+    {
+      "word": "ومن",
+      "errors": 29
+    },
+    {
+      "word": "غيره",
+      "errors": 29
+    },
+    {
+      "word": "ملك",
+      "errors": 29
+    },
+    {
+      "word": "الصلاه",
+      "errors": 29
+    },
+    {
+      "word": "مسلم",
+      "errors": 28
+    },
+    {
+      "word": "ه",
+      "errors": 28
+    },
+    {
+      "word": "الاخر",
+      "errors": 28
+    },
+    {
+      "word": "عدم",
+      "errors": 28
+    },
+    {
+      "word": "لا",
+      "errors": 28
+    },
+    {
+      "word": "صلي",
+      "errors": 28
+    },
+    {
+      "word": "الشافعي",
+      "errors": 27
+    }
+  ],
+  "examples_by_cause": {
+    "other": [
+      {
+        "word": "التعقيب",
+        "gold": "التعقيب",
+        "position_in_word": 3,
+        "word_length": 7
+      },
+      {
+        "word": "التعقيب",
+        "gold": "التعقيب",
+        "position_in_word": 3,
+        "word_length": 7
+      },
+      {
+        "word": "احداهما",
+        "gold": "إحداهما",
+        "position_in_word": 1,
+        "word_length": 7
+      },
+      {
+        "word": "اصطلحناه",
+        "gold": "اصطلحناه",
+        "position_in_word": 4,
+        "word_length": 8
+      },
+      {
+        "word": "التصحيح",
+        "gold": "التصحيح",
+        "position_in_word": 3,
+        "word_length": 7
+      },
+      {
+        "word": "ضمنته",
+        "gold": "ضمنته",
+        "position_in_word": 2,
+        "word_length": 5
+      },
+      {
+        "word": "ضمنتها",
+        "gold": "ضمنتها",
+        "position_in_word": 2,
+        "word_length": 6
+      },
+      {
+        "word": "بالاصباغ",
+        "gold": "بالأصباغ",
+        "position_in_word": 4,
+        "word_length": 8
+      },
+      {
+        "word": "ضمنته",
+        "gold": "ضمنته",
+        "position_in_word": 2,
+        "word_length": 5
+      },
+      {
+        "word": "واصباغه",
+        "gold": "وأصباغه",
+        "position_in_word": 2,
+        "word_length": 7
+      },
+      {
+        "word": "وهم",
+        "gold": "وهم",
+        "position_in_word": 1,
+        "word_length": 3
+      },
+      {
+        "word": "لحن",
+        "gold": "لحن",
+        "position_in_word": 1,
+        "word_length": 3
+      }
+    ],
+    "wrong_vowel": [
+      {
+        "word": "روايتان",
+        "gold": "روايتان",
+        "position_in_word": 0,
+        "word_length": 7
+      },
+      {
+        "word": "وتر",
+        "gold": "وتر",
+        "position_in_word": 0,
+        "word_length": 3
+      },
+      {
+        "word": "فعل",
+        "gold": "فعل",
+        "position_in_word": 0,
+        "word_length": 3
+      },
+      {
+        "word": "الجماعه",
+        "gold": "الجماعة",
+        "position_in_word": 2,
+        "word_length": 7
+      },
+      {
+        "word": "ممنوع",
+        "gold": "ممنوع",
+        "position_in_word": 0,
+        "word_length": 5
+      },
+      {
+        "word": "فيقوم",
+        "gold": "فيقوم",
+        "position_in_word": 1,
+        "word_length": 5
+      },
+      {
+        "word": "فيقوم",
+        "gold": "فيقوم",
+        "position_in_word": 2,
+        "word_length": 5
+      },
+      {
+        "word": "بساطا",
+        "gold": "بساطا",
+        "position_in_word": 3,
+        "word_length": 5
+      },
+      {
+        "word": "رجال",
+        "gold": "رجال",
+        "position_in_word": 0,
+        "word_length": 4
+      },
+      {
+        "word": "ضمنته",
+        "gold": "ضمنته",
+        "position_in_word": 1,
+        "word_length": 5
+      },
+      {
+        "word": "مصورا",
+        "gold": "مصورا",
+        "position_in_word": 1,
+        "word_length": 5
+      },
+      {
+        "word": "بمحرمه",
+        "gold": "بمحرمة",
+        "position_in_word": 1,
+        "word_length": 6
+      }
+    ],
+    "vowel_replaced_by_other_mark": [
+      {
+        "word": "روايتان",
+        "gold": "روايتان",
+        "position_in_word": 3,
+        "word_length": 7
+      },
+      {
+        "word": "اصطلحناه",
+        "gold": "اصطلحناه",
+        "position_in_word": 3,
+        "word_length": 8
+      },
+      {
+        "word": "المغنيه",
+        "gold": "المغنية",
+        "position_in_word": 3,
+        "word_length": 7
+      },
+      {
+        "word": "قطع",
+        "gold": "قطع",
+        "position_in_word": 1,
+        "word_length": 3
+      },
+      {
+        "word": "بمحرمه",
+        "gold": "بمحرمة",
+        "position_in_word": 2,
+        "word_length": 6
+      },
+      {
+        "word": "محرمه",
+        "gold": "محرمة",
+        "position_in_word": 1,
+        "word_length": 5
+      },
+      {
+        "word": "ليليني",
+        "gold": "ليليني",
+        "position_in_word": 1,
+        "word_length": 6
+      },
+      {
+        "word": "ليليني",
+        "gold": "ليليني",
+        "position_in_word": 3,
+        "word_length": 6
+      },
+      {
+        "word": "تكلمت",
+        "gold": "تكلمت",
+        "position_in_word": 3,
+        "word_length": 5
+      },
+      {
+        "word": "يغر",
+        "gold": "يغر",
+        "position_in_word": 1,
+        "word_length": 3
+      },
+      {
+        "word": "شرط",
+        "gold": "شرط",
+        "position_in_word": 1,
+        "word_length": 3
+      },
+      {
+        "word": "المسائل",
+        "gold": "المسائل",
+        "position_in_word": 3,
+        "word_length": 7
+      }
+    ],
+    "case_ending:wrong_vowel": [
+      {
+        "word": "وتر",
+        "gold": "وتر",
+        "position_in_word": 2,
+        "word_length": 3
+      },
+      {
+        "word": "جماعه",
+        "gold": "جماعة",
+        "position_in_word": 4,
+        "word_length": 5
+      },
+      {
+        "word": "فعل",
+        "gold": "فعل",
+        "position_in_word": 2,
+        "word_length": 3
+      },
+      {
+        "word": "التعقيب",
+        "gold": "التعقيب",
+        "position_in_word": 6,
+        "word_length": 7
+      },
+      {
+        "word": "الخلاف",
+        "gold": "الخلاف",
+        "position_in_word": 5,
+        "word_length": 6
+      },
+      {
+        "word": "المقنع",
+        "gold": "المقنع",
+        "position_in_word": 5,
+        "word_length": 6
+      },
+      {
+        "word": "ابن",
+        "gold": "ابن",
+        "position_in_word": 2,
+        "word_length": 3
+      },
+      {
+        "word": "المذهب",
+        "gold": "المذهب",
+        "position_in_word": 5,
+        "word_length": 6
+      },
+      {
+        "word": "الجماعه",
+        "gold": "الجماعة",
+        "position_in_word": 6,
+        "word_length": 7
+      },
+      {
+        "word": "احمد",
+        "gold": "أحمد",
+        "position_in_word": 3,
+        "word_length": 4
+      },
+      {
+        "word": "ابن",
+        "gold": "ابن",
+        "position_in_word": 2,
+        "word_length": 3
+      },
+      {
+        "word": "التصحيح",
+        "gold": "التصحيح",
+        "position_in_word": 6,
+        "word_length": 7
+      }
+    ],
+    "missing_mark": [
+      {
+        "word": "اطلق",
+        "gold": "أطلق",
+        "position_in_word": 0,
+        "word_length": 4
+      },
+      {
+        "word": "وم",
+        "gold": "وم",
+        "position_in_word": 0,
+        "word_length": 2
+      },
+      {
+        "word": "فيقوم",
+        "gold": "فيقوم",
+        "position_in_word": 3,
+        "word_length": 5
+      },
+      {
+        "word": "مصورا",
+        "gold": "مصورا",
+        "position_in_word": 2,
+        "word_length": 5
+      },
+      {
+        "word": "الا",
+        "gold": "ألا",
+        "position_in_word": 0,
+        "word_length": 3
+      },
+      {
+        "word": "مصورا",
+        "gold": "مصورا",
+        "position_in_word": 2,
+        "word_length": 5
+      },
+      {
+        "word": "مصور",
+        "gold": "مصور",
+        "position_in_word": 2,
+        "word_length": 4
+      },
+      {
+        "word": "الف",
+        "gold": "ألف",
+        "position_in_word": 0,
+        "word_length": 3
+      },
+      {
+        "word": "الي",
+        "gold": "إلى",
+        "position_in_word": 0,
+        "word_length": 3
+      },
+      {
+        "word": "اليها",
+        "gold": "إليها",
+        "position_in_word": 0,
+        "word_length": 5
+      },
+      {
+        "word": "اذا",
+        "gold": "إذا",
+        "position_in_word": 0,
+        "word_length": 3
+      },
+      {
+        "word": "اذانا",
+        "gold": "أذانا",
+        "position_in_word": 0,
+        "word_length": 5
+      }
+    ],
+    "inserted_mark": [
+      {
+        "word": "احداهما",
+        "gold": "إحداهما",
+        "position_in_word": 0,
+        "word_length": 7
+      },
+      {
+        "word": "تصاوير",
+        "gold": "تصاوير",
+        "position_in_word": 2,
+        "word_length": 6
+      },
+      {
+        "word": "تصاوير",
+        "gold": "تصاوير",
+        "position_in_word": 4,
+        "word_length": 6
+      },
+      {
+        "word": "ضمنته",
+        "gold": "ضمنته",
+        "position_in_word": 3,
+        "word_length": 5
+      },
+      {
+        "word": "ضمنتها",
+        "gold": "ضمنتها",
+        "position_in_word": 3,
+        "word_length": 6
+      },
+      {
+        "word": "ضمنته",
+        "gold": "ضمنته",
+        "position_in_word": 3,
+        "word_length": 5
+      },
+      {
+        "word": "اشتراها",
+        "gold": "اشتراها",
+        "position_in_word": 0,
+        "word_length": 7
+      },
+      {
+        "word": "اشتراها",
+        "gold": "اشتراها",
+        "position_in_word": 4,
+        "word_length": 7
+      },
+      {
+        "word": "اولو",
+        "gold": "أولو",
+        "position_in_word": 1,
+        "word_length": 4
+      },
+      {
+        "word": "واللين",
+        "gold": "واللين",
+        "position_in_word": 1,
+        "word_length": 6
+      },
+      {
+        "word": "فانتهي",
+        "gold": "فانتهى",
+        "position_in_word": 1,
+        "word_length": 6
+      },
+      {
+        "word": "ان",
+        "gold": "إن",
+        "position_in_word": 0,
+        "word_length": 2
+      }
+    ],
+    "case_ending:inserted_mark": [
+      {
+        "word": "ضمنته",
+        "gold": "ضمنته",
+        "position_in_word": 4,
+        "word_length": 5
+      },
+      {
+        "word": "ضمنته",
+        "gold": "ضمنته",
+        "position_in_word": 4,
+        "word_length": 5
+      },
+      {
+        "word": "علمته",
+        "gold": "علمته",
+        "position_in_word": 4,
+        "word_length": 5
+      },
+      {
+        "word": "تعديه",
+        "gold": "تعديه",
+        "position_in_word": 4,
+        "word_length": 5
+      },
+      {
+        "word": "قست",
+        "gold": "قست",
+        "position_in_word": 2,
+        "word_length": 3
+      },
+      {
+        "word": "حم",
+        "gold": "حم",
+        "position_in_word": 1,
+        "word_length": 2
+      },
+      {
+        "word": "وسلم",
+        "gold": "وسلم",
+        "position_in_word": 3,
+        "word_length": 4
+      },
+      {
+        "word": "ق",
+        "gold": "ق",
+        "position_in_word": 0,
+        "word_length": 1
+      },
+      {
+        "word": "سمعت",
+        "gold": "سمعت",
+        "position_in_word": 3,
+        "word_length": 4
+      },
+      {
+        "word": "النب",
+        "gold": "النب",
+        "position_in_word": 3,
+        "word_length": 4
+      },
+      {
+        "word": "يروي",
+        "gold": "يروى",
+        "position_in_word": 3,
+        "word_length": 4
+      },
+      {
+        "word": "قلت",
+        "gold": "قلت",
+        "position_in_word": 2,
+        "word_length": 3
+      }
+    ],
+    "case_ending:missing_mark": [
+      {
+        "word": "ل",
+        "gold": "ل",
+        "position_in_word": 0,
+        "word_length": 1
+      },
+      {
+        "word": "يك",
+        "gold": "يك",
+        "position_in_word": 1,
+        "word_length": 2
+      },
+      {
+        "word": "تحريك",
+        "gold": "تحريك",
+        "position_in_word": 4,
+        "word_length": 5
+      },
+      {
+        "word": "راي",
+        "gold": "رأي",
+        "position_in_word": 2,
+        "word_length": 3
+      },
+      {
+        "word": "ا",
+        "gold": "أ",
+        "position_in_word": 0,
+        "word_length": 1
+      },
+      {
+        "word": "ان",
+        "gold": "أن",
+        "position_in_word": 1,
+        "word_length": 2
+      },
+      {
+        "word": "ال",
+        "gold": "ال",
+        "position_in_word": 1,
+        "word_length": 2
+      },
+      {
+        "word": "والقطاني",
+        "gold": "والقطاني",
+        "position_in_word": 7,
+        "word_length": 8
+      },
+      {
+        "word": "الم",
+        "gold": "الم",
+        "position_in_word": 2,
+        "word_length": 3
+      },
+      {
+        "word": "خل",
+        "gold": "خل",
+        "position_in_word": 1,
+        "word_length": 2
+      },
+      {
+        "word": "الشافعي",
+        "gold": "الشافعي",
+        "position_in_word": 6,
+        "word_length": 7
+      },
+      {
+        "word": "هن",
+        "gold": "هن",
+        "position_in_word": 1,
+        "word_length": 2
+      }
+    ],
+    "case_ending:vowel_replaced_by_other_mark": [
+      {
+        "word": "وهم",
+        "gold": "وهم",
+        "position_in_word": 2,
+        "word_length": 3
+      },
+      {
+        "word": "وان",
+        "gold": "وأن",
+        "position_in_word": 2,
+        "word_length": 3
+      },
+      {
+        "word": "وان",
+        "gold": "وأن",
+        "position_in_word": 2,
+        "word_length": 3
+      },
+      {
+        "word": "نسمع",
+        "gold": "نسمع",
+        "position_in_word": 3,
+        "word_length": 4
+      },
+      {
+        "word": "يظلم",
+        "gold": "يظلم",
+        "position_in_word": 3,
+        "word_length": 4
+      },
+      {
+        "word": "وللملتقط",
+        "gold": "وللملتقط",
+        "position_in_word": 7,
+        "word_length": 8
+      },
+      {
+        "word": "الملتقط",
+        "gold": "الملتقط",
+        "position_in_word": 6,
+        "word_length": 7
+      },
+      {
+        "word": "ساقط",
+        "gold": "ساقط",
+        "position_in_word": 3,
+        "word_length": 4
+      },
+      {
+        "word": "الكم",
+        "gold": "الكم",
+        "position_in_word": 3,
+        "word_length": 4
+      },
+      {
+        "word": "عن",
+        "gold": "عن",
+        "position_in_word": 1,
+        "word_length": 2
+      },
+      {
+        "word": "ينظر",
+        "gold": "ينظر",
+        "position_in_word": 3,
+        "word_length": 4
+      },
+      {
+        "word": "منجز",
+        "gold": "منجز",
+        "position_in_word": 3,
+        "word_length": 4
+      }
+    ],
+    "case_ending:other": [
+      {
+        "word": "يغر",
+        "gold": "يغر",
+        "position_in_word": 2,
+        "word_length": 3
+      },
+      {
+        "word": "ان",
+        "gold": "إن",
+        "position_in_word": 1,
+        "word_length": 2
+      },
+      {
+        "word": "يصلح",
+        "gold": "يصلح",
+        "position_in_word": 3,
+        "word_length": 4
+      },
+      {
+        "word": "ان",
+        "gold": "إن",
+        "position_in_word": 1,
+        "word_length": 2
+      },
+      {
+        "word": "ونشات",
+        "gold": "ونشأت",
+        "position_in_word": 4,
+        "word_length": 5
+      },
+      {
+        "word": "نشات",
+        "gold": "نشأت",
+        "position_in_word": 3,
+        "word_length": 4
+      },
+      {
+        "word": "نزل",
+        "gold": "نزل",
+        "position_in_word": 2,
+        "word_length": 3
+      },
+      {
+        "word": "فتامل",
+        "gold": "فتأمل",
+        "position_in_word": 4,
+        "word_length": 5
+      },
+      {
+        "word": "يوجد",
+        "gold": "يوجد",
+        "position_in_word": 3,
+        "word_length": 4
+      },
+      {
+        "word": "رات",
+        "gold": "رأت",
+        "position_in_word": 2,
+        "word_length": 3
+      },
+      {
+        "word": "ان",
+        "gold": "إن",
+        "position_in_word": 1,
+        "word_length": 2
+      },
+      {
+        "word": "تركت",
+        "gold": "تركت",
+        "position_in_word": 3,
+        "word_length": 4
+      }
+    ],
+    "added_shadda": [
+      {
+        "word": "والنجار",
+        "gold": "والنجار",
+        "position_in_word": 4,
+        "word_length": 7
+      }
+    ],
+    "missing_shadda": [
+      {
+        "word": "يتخذهم",
+        "gold": "يتخذهم",
+        "position_in_word": 1,
+        "word_length": 6
+      },
+      {
+        "word": "الطريق",
+        "gold": "الطريق",
+        "position_in_word": 2,
+        "word_length": 6
+      },
+      {
+        "word": "حتي",
+        "gold": "حتى",
+        "position_in_word": 1,
+        "word_length": 3
+      },
+      {
+        "word": "الخزاعيه",
+        "gold": "الخزاعية",
+        "position_in_word": 6,
+        "word_length": 8
+      },
+      {
+        "word": "الشمس",
+        "gold": "الشمس",
+        "position_in_word": 2,
+        "word_length": 5
+      },
+      {
+        "word": "الشهداء",
+        "gold": "الشهداء",
+        "position_in_word": 2,
+        "word_length": 7
+      },
+      {
+        "word": "نسلم",
+        "gold": "نسلم",
+        "position_in_word": 2,
+        "word_length": 4
+      },
+      {
+        "word": "السلام",
+        "gold": "السلام",
+        "position_in_word": 2,
+        "word_length": 6
+      },
+      {
+        "word": "الله",
+        "gold": "الله",
+        "position_in_word": 2,
+        "word_length": 4
+      },
+      {
+        "word": "السلام",
+        "gold": "السلام",
+        "position_in_word": 2,
+        "word_length": 6
+      },
+      {
+        "word": "الله",
+        "gold": "الله",
+        "position_in_word": 2,
+        "word_length": 4
+      },
+      {
+        "word": "مما",
+        "gold": "مما",
+        "position_in_word": 1,
+        "word_length": 3
+      }
+    ],
+    "case_ending:missing_shadda": [
+      {
+        "word": "ثم",
+        "gold": "ثم",
+        "position_in_word": 1,
+        "word_length": 2
+      },
+      {
+        "word": "عم",
+        "gold": "عم",
+        "position_in_word": 1,
+        "word_length": 2
+      },
+      {
+        "word": "رد",
+        "gold": "رد",
+        "position_in_word": 1,
+        "word_length": 2
+      },
+      {
+        "word": "ثم",
+        "gold": "ثم",
+        "position_in_word": 1,
+        "word_length": 2
+      },
+      {
+        "word": "ثم",
+        "gold": "ثم",
+        "position_in_word": 1,
+        "word_length": 2
+      },
+      {
+        "word": "فسكت",
+        "gold": "فسكت",
+        "position_in_word": 3,
+        "word_length": 4
+      },
+      {
+        "word": "عم",
+        "gold": "عم",
+        "position_in_word": 1,
+        "word_length": 2
+      },
+      {
+        "word": "ثم",
+        "gold": "ثم",
+        "position_in_word": 1,
+        "word_length": 2
+      },
+      {
+        "word": "ثم",
+        "gold": "ثم",
+        "position_in_word": 1,
+        "word_length": 2
+      },
+      {
+        "word": "ان",
+        "gold": "أن",
+        "position_in_word": 1,
+        "word_length": 2
+      },
+      {
+        "word": "الجر",
+        "gold": "الجر",
+        "position_in_word": 3,
+        "word_length": 4
+      },
+      {
+        "word": "افر",
+        "gold": "أفر",
+        "position_in_word": 2,
+        "word_length": 3
+      }
+    ],
+    "case_ending:added_shadda": [
+      {
+        "word": "حج",
+        "gold": "حج",
+        "position_in_word": 1,
+        "word_length": 2
+      },
+      {
+        "word": "الحط",
+        "gold": "الحط",
+        "position_in_word": 3,
+        "word_length": 4
+      },
+      {
+        "word": "الغازي",
+        "gold": "الغازي",
+        "position_in_word": 5,
+        "word_length": 6
+      },
+      {
+        "word": "اللغوي",
+        "gold": "اللغوي",
+        "position_in_word": 5,
+        "word_length": 6
+      },
+      {
+        "word": "حج",
+        "gold": "حج",
+        "position_in_word": 1,
+        "word_length": 2
+      }
+    ]
+  }
+}

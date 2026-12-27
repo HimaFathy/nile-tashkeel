@@ -1,0 +1,56 @@
+{
+  "sample_rows": 500,
+  "full_der_pct": 17.82,
+  "variants": [
+    {
+      "variant": "full model",
+      "der_pct": 17.82,
+      "delta_pp": 0.0
+    },
+    {
+      "variant": "without w",
+      "der_pct": 17.82,
+      "delta_pp": 0.0
+    },
+    {
+      "variant": "without ctx5",
+      "der_pct": 27.67,
+      "delta_pp": 9.85
+    },
+    {
+      "variant": "without ctx3",
+      "der_pct": 18.76,
+      "delta_pp": 0.94
+    },
+    {
+      "variant": "without ctx2",
+      "der_pct": 17.85,
+      "delta_pp": 0.03
+    },
+    {
+      "variant": "without ctx1",
+      "der_pct": 17.82,
+      "delta_pp": 0.0
+    },
+    {
+      "variant": "without prefix",
+      "der_pct": 17.82,
+      "delta_pp": 0.0
+    },
+    {
+      "variant": "without suffix",
+      "der_pct": 17.82,
+      "delta_pp": 0.0
+    },
+    {
+      "variant": "without letter",
+      "der_pct": 17.82,
+      "delta_pp": 0.0
+    },
+    {
+      "variant": "without punct",
+      "der_pct": 17.82,
+      "delta_pp": 0.0
+    }
+  ]
+}
