@@ -181,3 +181,20 @@ reports 14.51% and hides its case-ending failures would be less useful than this
 
 Built by [Ebrahim Fathy](https://github.com/HimaFathy). MIT licensed. The corpus is Tashkeela,
 distributed by the Arabic ML community; see `scripts/fetch_data.py` for the exact files and hashes.
+
+## Run it in one command
+
+```bash
+docker build -t nile-tashkeel .
+docker run --rm nile-tashkeel                         # 21 tests, no data needed
+docker run --rm nile-tashkeel make data train eval    # full reproduction, ~300 MB download
+```
+
+## More than the README
+
+- [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) - the pieces, why a backoff
+  tagger, the serialisation bug, and where the ceiling is.
+- `evidence/case-endings.json` - the two rejected routes for case endings, with
+  the numbers that rejected them.
+- `evidence/coverage.json` - line coverage of `src/` (`make coverage`, 86.2%,
+  measured with the standard library).

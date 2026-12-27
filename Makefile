@@ -32,3 +32,6 @@ test:
 	pytest tests/ -q
 
 all: test eval ablation attribution errors case-endings
+
+coverage:
+	PYTHONPATH=src python3 scripts/coverage.py

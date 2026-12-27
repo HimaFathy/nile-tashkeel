@@ -1,0 +1,39 @@
+{
+  "files": {
+    "src/nile_tashkeel/__init__.py": {
+      "lines": 2,
+      "covered": 2,
+      "pct": 100.0
+    },
+    "src/nile_tashkeel/cli.py": {
+      "lines": 24,
+      "covered": 15,
+      "pct": 62.5
+    },
+    "src/nile_tashkeel/corpus.py": {
+      "lines": 88,
+      "covered": 69,
+      "pct": 78.4
+    },
+    "src/nile_tashkeel/features.py": {
+      "lines": 45,
+      "covered": 42,
+      "pct": 93.3
+    },
+    "src/nile_tashkeel/model.py": {
+      "lines": 89,
+      "covered": 81,
+      "pct": 91.0
+    },
+    "src/nile_tashkeel/rules.py": {
+      "lines": 42,
+      "covered": 41,
+      "pct": 97.6
+    }
+  },
+  "total": {
+    "lines": 290,
+    "covered": 250,
+    "pct": 86.2
+  }
+}

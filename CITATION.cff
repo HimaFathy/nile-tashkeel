@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If this project helped your work, cite it as below."
+title: "nile-tashkeel"
+abstract: "Arabic diacritization from scratch: a CPU backoff tagger with an honest evaluation and error analysis"
+authors:
+  - family-names: Fathy
+    given-names: Ebrahim
+repository-code: "https://github.com/HimaFathy/nile-tashkeel"
+license: MIT
